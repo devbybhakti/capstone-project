@@ -1,0 +1,36 @@
+
+---
+description: Project-wide development rules for the AI Fluency capstone repository
+alwaysApply: true
+---
+
+# Project Overview
+- This repository is for the AI Fluency capstone assignment.
+- Keep the project simple, organized, and easy to understand.
+- Follow the requirements provided in the assignment.
+
+# Technology Stack
+- Language: JavaScript
+- Runtime: Node.js (LTS)
+- Version Control: Git
+- Editor and AI Assistant: Cursor
+
+# Coding Conventions
+- Use clear and meaningful names for files, variables, and functions.
+- Write clean, readable, and maintainable code.
+- Use consistent indentation and formatting.
+- Add comments wherever they improve clarity.
+- Avoid unnecessary dependencies and complexity.
+- Keep files organized in appropriate folders.
+
+# Git Conventions
+- Follow Conventional Commits.
+- Use commit prefixes such as feat, fix, docs, chore, and refactor.
+- Write short, meaningful commit messages.
+- Do not commit unnecessary files or sensitive information.
+
+# AI Assistant Guidelines
+- Follow the user's instructions and assignment requirements.
+- Explain significant changes before applying them.
+- Do not introduce unrelated features.
+- Keep documentation accurate and up to date.
