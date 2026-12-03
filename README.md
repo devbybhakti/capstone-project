@@ -6,11 +6,11 @@ A repository for the capstone project developed as part of the AI-assisted devel
 
 ## Overview
 
-[Project purpose, problem, and assignment context to be added.]
+This repository contains the initial setup, project documentation, and development conventions for my AI Fluency capstone project. Application details and implementation will be added as development progresses.
 
 ## Features
 
-- [To be added]
+- Application features will be documented as development progresses.
 
 ## Tech stack
 
