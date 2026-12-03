@@ -49,9 +49,11 @@ Usage instructions will be documented once the application is available.
 
 ## AI assistance
 
-Cursor is the AI coding assistant for this project.
+Cursor was used as the AI coding assistant for this project.
 
-[Record of how AI was used, what was reviewed, and what was changed to be added.]
+- Reviewed and improved the README introduction.
+- Checked project documentation for clarity and consistency.
+- Followed the project conventions defined in `.cursor/rules/project-rules.mdc`.
 
 ## Author
 
