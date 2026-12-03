@@ -29,15 +29,11 @@ Editor and AI assistant: Cursor
 
 ## Setup
 
-Setup and run steps are not available yet.
-
-```text
-[Clone, install, and run commands to be added]
-```
+Installation and execution instructions will be added when the application is developed.
 
 ## Usage
 
-[Usage instructions and examples to be added.]
+Usage instructions will be documented once the application is available.
 
 ## Project structure
 
