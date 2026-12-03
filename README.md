@@ -1,12 +1,10 @@
 # capstone-project
 
-A repository for the capstone project developed as part of the AI-assisted development track..
+A repository for the capstone project developed as part of the AI-assisted development track.
 
 **Status:** Early setup. Application code is not in this repository yet.
 
 ## Overview
-
-A repository for the capstone project developed as part of the AI-assisted development track..
 
 [Project purpose, problem, and assignment context to be added.]
 
